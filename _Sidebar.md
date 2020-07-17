@@ -1,2 +1,2 @@
 ### Table of Contents
-* Home
+* [Home](https://github.com/bauripalash/mewmew/wiki)
